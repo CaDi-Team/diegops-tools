@@ -30,7 +30,7 @@ webpki-root-certs = "1.0"
 regex = "1"
 clap_complete = "4"
 clap_mangen = "0.3"
-rpassword = "7"
+rpassword = "8"
 # Prompts for `diegops init` (ADR 0001 D5); no fuzzy matcher to save size.
 inquire = { version = "0.9.5", default-features = false, features = ["crossterm"] }
 
